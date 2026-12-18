@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good evening, I'm CherubicHeron61
 
-<!--
-**CherubicHeron61/CherubicHeron61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+Greetings! Writing more Ruby · Full-stack developer · Rust · kayaking & tennis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Off-screen:** Loves dogs. Weekends are for side projects and long walks.
+
+**Daily drivers:** TypeScript, React & Node.js, C#, JavaScript & Node.js, Elixir, Dart, Rust & Linux
+
+**About me:** Security engineer · SQL & PostgreSQL.
+
+**Right now:** Exploring side projects; Around Karlsruhe; Learning C# and Lua.
